@@ -4,7 +4,7 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#101b18"><meta name="description" content="あなたに届く、特別なクリスマスカード。3種類のカードからランダムで1枚をプレゼント。">
 <title>Christmas Card</title>
-<link rel="stylesheet" href="style.css?v=photo-1"><script src="app.js?v=photo-alert-1" defer></script>
+<link rel="stylesheet" href="style.css?v=photo-notice-2"><script src="app.js?v=photo-notice-2" defer></script>
 </head>
 <body>
 <div class="snow" aria-hidden="true"></div>
@@ -25,6 +25,10 @@
 <p>画像を長押しして「写真に保存」や「画像を保存」を選んでください。操作名・保存先は端末によって異なります。</p>
 <img id="photo-preview" alt="">
 <a id="original-photo" target="_blank" rel="noopener">画像だけを開く</a>
+</dialog>
+<dialog id="save-notice" aria-labelledby="save-notice-message">
+<p id="save-notice-message">写真アプリで保存を確認してね</p>
+<form method="dialog"><button autofocus>OK</button></form>
 </dialog>
 <noscript>カードの抽選にはJavaScriptを有効にしてください。</noscript>
 </body></html>
