@@ -12,11 +12,25 @@ Life is Tech! Xmas Camp のクリスマスカードガチャWebです。スマ�
 ## ローカルでの確認
 
 ```sh
-python3 -m http.server 4173 --directory dist
+python3 -m http.server 4173
 ```
 
 ブラウザで http://localhost:4173 を開きます。
 
 ## ファイル構成
 
-`dist/` に公開用のHTML、CSS、JavaScript、カード画像が入っています。ビルドは不要です。静的ホスティングでは公開ディレクトリに `dist` を指定してください。
+リポジトリ直下に公開用ファイルを配置しています。ビルドは不要です。
+
+```text
+index.html
+style.css
+app.js
+assets/
+  normal.png
+  rare.png
+  super-rare.png
+```
+
+## GitHub Pages
+
+リポジトリの Settings → Pages で、Source を「Deploy from a branch」、ブランチを `main`、フォルダを `/ (root)` に設定して保存してください。
