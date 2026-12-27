@@ -22,6 +22,7 @@ save.addEventListener('click',async event=>{
       sharing=true;
       // Call directly from the tap, using the file prepared during the draw.
       await navigator.share({files:[shareFile]});
+      window.alert('写真アプリで保存をご確認ください。\n「画像を保存」を選択した場合は、保存したカードをご確認いただけます。');
     } else { showPhoto(); }
   } catch(error){
     if(error.name!=='AbortError')showPhoto();
